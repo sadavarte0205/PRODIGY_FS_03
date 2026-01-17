@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Local Store E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Local Store 🛒</h1>
+</header>
+
+<section class="products">
+    <div class="product">
+<img src="images/apples.jpg" alt="Apples">
+        <h3>Fresh Apples</h3>
+        <p>₹120 / kg</p>
+        <button onclick="addToCart('Fresh Apples',120)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+<img src="images/milk.jpg" alt="Milk Packet">
+        <h3>Milk Packet</h3>
+        <p>₹50</p>
+        <button onclick="addToCart('Milk Packet',50)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+<img src="images/bread.jpg" alt="Bread">
+        <h3>Bread</h3>
+        <p>₹40</p>
+        <button onclick="addToCart('Bread',40)">Add to Cart</button>
+    </div>
+
+    <div class="product">
+<img src="images/rice.jpg" alt="Rice">
+    <h3>Rice (5 Kg)</h3>
+    <p>₹350</p>
+    <button onclick="addToCart('Rice (5 Kg)',350)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="images/sugar.jpg" alt="Sugar">
+    <h3>Sugar (1 Kg)</h3>
+    <p>₹45</p>
+    <button onclick="addToCart('Sugar (1 Kg)',45)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="images/oil.jpg" alt="Cooking Oil">
+    <h3>Cooking Oil (1 L)</h3>
+    <p>₹180</p>
+    <button onclick="addToCart('Cooking Oil (1 L)',180)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="images/tea.jpg" alt="Tea Powder">
+    <h3>Tea Powder</h3>
+    <p>₹120</p>
+    <button onclick="addToCart('Tea Powder',120)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="images/biscuits.jpg" alt="Biscuits">
+    <h3>Biscuits Pack</h3>
+    <p>₹30</p>
+    <button onclick="addToCart('Biscuits Pack',30)">Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="images/eggs.jpg" alt="Eggs">
+    <h3>Eggs (12 pcs)</h3>
+    <p>₹90</p>
+    <button onclick="addToCart('Eggs (12 pcs)',90)">Add to Cart</button>
+</div>
+
+</section>
+
+<section class="cart">
+    <h2>🛍 Shopping Cart</h2>
+    <ul id="cartItems"></ul>
+    <h3>Total: ₹<span id="total">0</span></h3>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
